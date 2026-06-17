@@ -1,0 +1,202 @@
+{
+  "stages": [
+    {
+      "id": 1,
+      "title": "처음 주문: 불고기버거 단품",
+      "difficulty": "쉬움",
+      "level_required": 1,
+      "xp": 45,
+      "target_seconds": 180,
+      "order_type": "포장",
+      "payment_method": "카드 결제",
+      "focus_step": "order_type",
+      "guide": "포장을 선택하고 불고기버거 단품 1개를 카드로 결제해보세요.",
+      "objectives": [
+        {
+          "menu_id": 1,
+          "qty": 1,
+          "options": {
+            "type": "단품"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "간단 추가: 감자튀김과 콜라",
+      "difficulty": "쉬움",
+      "level_required": 1,
+      "xp": 50,
+      "target_seconds": 170,
+      "order_type": "매장",
+      "payment_method": "현금 결제",
+      "focus_step": "category",
+      "guide": "매장 식사를 선택하고 사이드와 음료 카테고리를 각각 사용해보세요.",
+      "objectives": [
+        {
+          "menu_id": 10,
+          "qty": 1,
+          "options": {}
+        },
+        {
+          "menu_id": 14,
+          "qty": 1,
+          "options": {}
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "세트 입문: 치킨버거 세트",
+      "difficulty": "보통",
+      "level_required": 1,
+      "xp": 70,
+      "target_seconds": 150,
+      "order_type": "매장",
+      "payment_method": "카드 결제",
+      "focus_step": "option",
+      "guide": "치킨버거 세트에서 콜라와 감자튀김을 선택해보세요.",
+      "objectives": [
+        {
+          "menu_id": 7,
+          "qty": 1,
+          "options": {
+            "type": "세트",
+            "drink": "콜라",
+            "side": "감자튀김"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "옵션 변경: 새우버거 세트",
+      "difficulty": "보통",
+      "level_required": 2,
+      "xp": 85,
+      "target_seconds": 135,
+      "order_type": "포장",
+      "payment_method": "모바일 결제",
+      "focus_step": "option",
+      "guide": "새우버거 세트의 음료를 오렌지주스, 사이드를 치즈스틱으로 바꿔보세요.",
+      "objectives": [
+        {
+          "menu_id": 8,
+          "qty": 1,
+          "options": {
+            "type": "세트",
+            "drink": "오렌지주스",
+            "side": "치즈스틱"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "장바구니 확인: 세트와 디저트",
+      "difficulty": "어려움",
+      "level_required": 2,
+      "xp": 110,
+      "target_seconds": 115,
+      "order_type": "매장",
+      "payment_method": "카드 결제",
+      "focus_step": "cart",
+      "guide": "불고기버거 세트와 애플파이를 담고 수량과 총액을 확인해보세요.",
+      "objectives": [
+        {
+          "menu_id": 6,
+          "qty": 1,
+          "options": {
+            "type": "세트",
+            "drink": "콜라",
+            "side": "감자튀김"
+          }
+        },
+        {
+          "menu_id": 19,
+          "qty": 1,
+          "options": {}
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "여러 카테고리: 더블버거 세트 만들기",
+      "difficulty": "어려움",
+      "level_required": 3,
+      "xp": 125,
+      "target_seconds": 105,
+      "order_type": "포장",
+      "payment_method": "현금 결제",
+      "focus_step": "menu",
+      "guide": "더블버거를 세트로 바꾸고 사이다와 치킨너겟을 선택해보세요.",
+      "objectives": [
+        {
+          "menu_id": 5,
+          "qty": 1,
+          "options": {
+            "type": "세트",
+            "drink": "사이다",
+            "side": "치킨너겟"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "빠른 결제: 치즈버거 세트와 쿠키",
+      "difficulty": "전문가",
+      "level_required": 3,
+      "xp": 150,
+      "target_seconds": 90,
+      "order_type": "매장",
+      "payment_method": "모바일 결제",
+      "focus_step": "payment",
+      "guide": "치즈버거 세트를 아이스티와 치킨너겟으로 바꾸고 초코쿠키를 추가하세요.",
+      "objectives": [
+        {
+          "menu_id": 9,
+          "qty": 1,
+          "options": {
+            "type": "세트",
+            "drink": "아이스티",
+            "side": "치킨너겟"
+          }
+        },
+        {
+          "menu_id": 20,
+          "qty": 1,
+          "options": {}
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "종합 연습: 새우버거 세트와 아이스크림",
+      "difficulty": "전문가",
+      "level_required": 4,
+      "xp": 180,
+      "target_seconds": 75,
+      "order_type": "포장",
+      "payment_method": "카드 결제",
+      "focus_step": "finish",
+      "guide": "새우버거 세트를 오렌지주스와 콘샐러드로 바꾸고 아이스크림을 추가하세요.",
+      "objectives": [
+        {
+          "menu_id": 8,
+          "qty": 1,
+          "options": {
+            "type": "세트",
+            "drink": "오렌지주스",
+            "side": "콘샐러드"
+          }
+        },
+        {
+          "menu_id": 18,
+          "qty": 1,
+          "options": {}
+        }
+      ]
+    }
+  ]
+}

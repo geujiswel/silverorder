@@ -1,0 +1,10 @@
+# Security-aware dependency floor, checked June 2026.
+Flask>=3.1.3,<3.2
+Werkzeug>=3.1.8,<3.2
+Jinja2>=3.1.6,<3.2
+
+# Production WSGI server. Gunicorn is for Linux/macOS hosts.
+gunicorn>=23.0,<24; platform_system != "Windows"
+
+# Windows-friendly production WSGI server for local demos or Windows servers.
+waitress>=3.0,<4; platform_system == "Windows"

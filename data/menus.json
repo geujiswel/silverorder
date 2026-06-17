@@ -1,0 +1,269 @@
+{
+  "menus": [
+    {
+      "id": 1,
+      "category": "burger",
+      "name": "불고기버거",
+      "desc": "달콤한 불고기 소스가 들어간 부드러운 버거",
+      "price": 4800,
+      "image": "images/bulgogi.png",
+      "recommended": true
+    },
+    {
+      "id": 2,
+      "category": "burger",
+      "name": "치킨버거",
+      "desc": "바삭한 치킨 패티가 들어간 인기 메뉴",
+      "price": 5200,
+      "image": "images/chicken.png",
+      "recommended": false
+    },
+    {
+      "id": 3,
+      "category": "burger",
+      "name": "새우버거",
+      "desc": "고소한 새우 패티와 상큼한 소스의 조합",
+      "price": 5500,
+      "image": "images/shrimp.png",
+      "recommended": true
+    },
+    {
+      "id": 4,
+      "category": "burger",
+      "name": "치즈버거",
+      "desc": "치즈와 패티가 잘 어울리는 기본 버거",
+      "price": 5000,
+      "image": "images/cheeseburger.png",
+      "recommended": false
+    },
+    {
+      "id": 5,
+      "category": "burger",
+      "name": "더블버거",
+      "desc": "패티가 두 장 들어간 든든한 버거",
+      "price": 6900,
+      "image": "images/doubleburger.png",
+      "recommended": false
+    },
+    {
+      "id": 6,
+      "category": "set",
+      "name": "불고기버거 세트",
+      "desc": "불고기버거 + 사이드 + 음료",
+      "price": 7100,
+      "image": "images/bulgogi_set.png",
+      "recommended": true
+    },
+    {
+      "id": 7,
+      "category": "set",
+      "name": "치킨버거 세트",
+      "desc": "치킨버거 + 사이드 + 음료",
+      "price": 7600,
+      "image": "images/chicken_set.png",
+      "recommended": false
+    },
+    {
+      "id": 8,
+      "category": "set",
+      "name": "새우버거 세트",
+      "desc": "새우버거 + 사이드 + 음료",
+      "price": 7900,
+      "image": "images/shrimp_set.png",
+      "recommended": true
+    },
+    {
+      "id": 9,
+      "category": "set",
+      "name": "치즈버거 세트",
+      "desc": "치즈버거 + 사이드 + 음료",
+      "price": 7300,
+      "image": "images/cheese_set.png",
+      "recommended": false
+    },
+    {
+      "id": 10,
+      "category": "side",
+      "name": "감자튀김",
+      "desc": "바삭하게 튀긴 기본 인기 사이드 메뉴",
+      "price": 2200,
+      "image": "images/fries.png",
+      "recommended": true
+    },
+    {
+      "id": 11,
+      "category": "side",
+      "name": "치즈스틱",
+      "desc": "고소하게 늘어나는 치즈 간식",
+      "price": 2500,
+      "image": "images/cheesestick.png",
+      "recommended": false
+    },
+    {
+      "id": 12,
+      "category": "side",
+      "name": "치킨너겟",
+      "desc": "한입에 먹기 좋은 바삭한 너겟",
+      "price": 2800,
+      "image": "images/nugget.png",
+      "recommended": false
+    },
+    {
+      "id": 13,
+      "category": "side",
+      "name": "콘샐러드",
+      "desc": "달콤한 콘이 들어간 부드러운 샐러드",
+      "price": 2400,
+      "image": "images/cornsalad.png",
+      "recommended": false
+    },
+    {
+      "id": 14,
+      "category": "drink",
+      "name": "콜라",
+      "desc": "시원한 탄산음료",
+      "price": 1700,
+      "image": "images/cola.png",
+      "recommended": true
+    },
+    {
+      "id": 15,
+      "category": "drink",
+      "name": "사이다",
+      "desc": "깔끔한 맛의 탄산음료",
+      "price": 1700,
+      "image": "images/cider.png",
+      "recommended": false
+    },
+    {
+      "id": 16,
+      "category": "drink",
+      "name": "오렌지주스",
+      "desc": "달콤한 과일 음료",
+      "price": 2000,
+      "image": "images/orangejuice.png",
+      "recommended": false
+    },
+    {
+      "id": 17,
+      "category": "drink",
+      "name": "아이스티",
+      "desc": "달콤하고 시원한 티 음료",
+      "price": 2200,
+      "image": "images/icetea.png",
+      "recommended": false
+    },
+    {
+      "id": 18,
+      "category": "dessert",
+      "name": "아이스크림",
+      "desc": "부드럽고 시원한 바닐라 아이스크림",
+      "price": 1800,
+      "image": "images/icecream.png",
+      "recommended": false
+    },
+    {
+      "id": 19,
+      "category": "dessert",
+      "name": "애플파이",
+      "desc": "달콤한 사과잼이 들어간 따뜻한 파이",
+      "price": 2200,
+      "image": "images/applepie.png",
+      "recommended": true
+    },
+    {
+      "id": 20,
+      "category": "dessert",
+      "name": "초코쿠키",
+      "desc": "진한 초코칩이 들어간 쿠키",
+      "price": 1500,
+      "image": "images/cookie.png",
+      "recommended": false
+    }
+  ],
+  "categories": [
+    {
+      "key": "burger",
+      "label": "버거",
+      "guide": "가장 많이 찾는 기본 메뉴입니다."
+    },
+    {
+      "key": "set",
+      "label": "세트",
+      "guide": "버거, 사이드, 음료가 함께 나옵니다."
+    },
+    {
+      "key": "side",
+      "label": "사이드",
+      "guide": "간단히 추가할 수 있는 메뉴입니다."
+    },
+    {
+      "key": "drink",
+      "label": "음료",
+      "guide": "차가운 음료를 고를 수 있습니다."
+    },
+    {
+      "key": "dessert",
+      "label": "디저트",
+      "guide": "식사 후 간단한 간식입니다."
+    }
+  ],
+  "options": {
+    "types": [
+      {
+        "value": "단품",
+        "label": "단품",
+        "extra": 0
+      },
+      {
+        "value": "세트",
+        "label": "세트 (+2,000원)",
+        "extra": 2000
+      }
+    ],
+    "drinks": [
+      {
+        "value": "콜라",
+        "label": "콜라",
+        "extra": 0
+      },
+      {
+        "value": "사이다",
+        "label": "사이다",
+        "extra": 0
+      },
+      {
+        "value": "오렌지주스",
+        "label": "오렌지주스 (+300원)",
+        "extra": 300
+      },
+      {
+        "value": "아이스티",
+        "label": "아이스티 (+500원)",
+        "extra": 500
+      }
+    ],
+    "sides": [
+      {
+        "value": "감자튀김",
+        "label": "감자튀김",
+        "extra": 0
+      },
+      {
+        "value": "치즈스틱",
+        "label": "치즈스틱 (+300원)",
+        "extra": 300
+      },
+      {
+        "value": "치킨너겟",
+        "label": "치킨너겟 (+600원)",
+        "extra": 600
+      },
+      {
+        "value": "콘샐러드",
+        "label": "콘샐러드 (+200원)",
+        "extra": 200
+      }
+    ]
+  }
+}
